@@ -1,0 +1,46 @@
+Banking App
+About
+A simple Android banking app built in Kotlin as part of the Android coding assessment.
+Features
+- Splash screen with app logo.
+- Login using mock credentials.
+- Home screen showing customer details from JSONPlaceholder.
+- Mock account details displayed in a list.
+- Bottom navigation for Home, Payments, Cards and Profile.
+- Loading, error, retry and pull-to-refresh support.
+Login
+The app uses mock authentication.
+- Username: testuser
+- Password: Password123
+No real banking credentials are used.
+API
+Customer details are fetched from:
+
+https://jsonplaceholder.typicode.com/users
+
+The first user in the response is displayed on the Home and Profile screens. Account numbers and balances are local sample data.
+Tech Used
+- Kotlin
+- XML layouts and View Binding
+- LiveData
+- Hilt
+- RecyclerView
+- Material BottomNavigationView
+- AndroidX SwipeRefreshLayout
+- Gradle
+Tests
+Instrumentation tests are available for:
+- Login validation
+- Splash navigation
+- Bottom navigation
+- Cards and Payments placeholder screens
+Run instrumentation tests using:
+./gradlew connectedAndroidTest
+The assessment also asks for at least two unit tests. Separate JVM unit tests for login validation and customer API handling still need to be added if they are not already present.
+Run the App
+1. Open the project in Android Studio.
+2. Sync Gradle.
+3. Run the app on an emulator or Android device.
+Make sure the app has internet permission and the users API endpoint is configured correctly.
+Notes
+This is a demo project only. Login is mocked, account details are sample data, and Payments and Cards are placeholder screens. It does not support real banking transactions.
